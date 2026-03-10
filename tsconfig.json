@@ -1,0 +1,6 @@
+{
+  "extends": "@listman/config/tsconfig.base.json",
+  "compilerOptions": {
+    "strictNullChecks": true
+  }
+}
